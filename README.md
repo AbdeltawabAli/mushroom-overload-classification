@@ -1,19 +1,37 @@
 # Mushroom Overload Classification
 
-Data cleaning and classifier comparison on the Mushroom Overload dataset.
+Learning notebook that compares scikit-learn classifiers on a tabular mushroom dataset.
 
-## Notebook
+## How it works
 
-- [`classification-using-machine-learning.ipynb`](classification-using-machine-learning.ipynb)
+1. Inspect the data and handle missing fields.
+2. Encode and scale the selected features, then prepare training and test partitions.
+3. Compare decision trees, random forests, and nearest neighbors with classification reports and confusion matrices.
 
 ## Run locally
 
-```bash
-python -m pip install -r requirements.txt
-jupyter notebook
-```
+**Stack:** Python, Jupyter Notebook. See [requirements.txt](requirements.txt) for the project libraries.
 
-The notebook expects `mushroom_overload.csv` at `/kaggle/input/mushroom-overload/mushroom_overload.csv`. Obtain the data separately and adjust the notebook path for local use. It is a learning exercise, not guidance on identifying edible mushrooms.
+1. Open a local copy of the repository in a terminal.
+2. Obtain authorized `mushroom_overload.csv` separately and replace the Kaggle data path with its local location.
+3. Install the dependencies and start Jupyter:
+
+   ```bash
+   python -m pip install -r requirements.txt
+   jupyter notebook classification-using-machine-learning.ipynb
+   ```
+
+4. Select the notebook you want to run, review any platform-specific paths or setup cells, then execute it from the top. Previously saved outputs are not required.
+
+## Repository layout
+
+- [`LICENSE`](LICENSE): License and its terms.
+- [`classification-using-machine-learning.ipynb`](classification-using-machine-learning.ipynb): Project notebook.
+- [`requirements.txt`](requirements.txt): Python dependencies.
+
+## Scope
+
+No dataset or results are bundled. The model is not a guide for deciding which mushrooms are safe to eat.
 
 ## Source and license
 
